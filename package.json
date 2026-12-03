@@ -1,0 +1,10 @@
+{
+  "name": "veva-node",
+  "version": "1.0.0",
+  "description": "Panel server mini untuk Android + Termux: monitoring, file manager, terminal, database SQLite, hosting statis.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.5.0" },
+  "keywords": ["termux", "android", "panel", "server", "file-manager"],
+  "license": "MIT"
+}
